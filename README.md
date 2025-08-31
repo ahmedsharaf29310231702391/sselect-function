@@ -1,2 +1,2 @@
-# sselect-function
-elect function in SQL
+# select-function
+select function in SQL
